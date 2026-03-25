@@ -1,0 +1,31 @@
+[
+  {
+    "order_id": "1001",
+    "customer": "Alice Smith",
+    "city": "New York",
+    "status": "On Time",
+    "error": "Invalid city or API error"
+  },
+  {
+    "order_id": "1002",
+    "customer": "Bob Jones",
+    "city": "Mumbai",
+    "status": "On Time",
+    "error": "Invalid city or API error"
+  },
+  {
+    "order_id": "1003",
+    "customer": "Charlie Green",
+    "city": "London",
+    "status": "Delayed",
+    "error": "Invalid city or API error",
+    "message": "Hi Charlie Green, your order to London is delayed due to rain. We truly appreciate your patience and understanding!"
+  },
+  {
+    "order_id": "1004",
+    "customer": "InvalidCity123",
+    "city": "InvalidCity123",
+    "status": "Pending",
+    "error": "Invalid city or API error"
+  }
+]
